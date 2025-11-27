@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            light: '#6366F1',
+                            DEFAULT: '#4F46E5',
+                        },
+                        neutral: {
+                            dark: '#0F0F0F',
+                            darker: '#1A1A1A',
+                            darkest: '#27272A',
+                        },
+                        accent: '#2DD4BF',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        h3, h4, h5, h6, p {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        body {
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(to bottom right, #000000, #0F0F25, #1E1E45);
+        }
+        
+        .glassmorphism {
+            background: rgba(15, 15, 15, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .glow-effect-hover:hover {
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.5);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .filter-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .filter-btn.active {
+            background: #6366F1;
+            color: white;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glassmorphism border-b border-neutral-darkest">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold text-primary-light hover:text-accent transition-colors">
+                    Portfolio
+                </a>
+                
+                <div class="flex space-x-8">
+                    <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+                    <a href="index.html#projects" class="hover:text-accent transition-colors">Back to Projects</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- All Projects Section -->
+    <section class="pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl md:text-6xl font-bold text-center mb-8">
+                All <span class="text-primary-light">Projects</span>
+            </h1>
+            <p class="text-center text-gray-300 mb-12 max-w-2xl mx-auto">
+                Explore my complete collection of web development projects, from frontend applications to WordPress solutions.
+            </p>
+            
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="filter-btn active px-6 py-2 rounded-lg glassmorphism hover:bg-primary-light/20" data-filter="all">
+                    All Projects
+                </button>
+                <button class="filter-btn px-6 py-2 rounded-lg glassmorphism hover:bg-primary-light/20" data-filter="frontend">
+                    Frontend
+                </button>
+                <button class="filter-btn px-6 py-2 rounded-lg glassmorphism hover:bg-primary-light/20" data-filter="wordpress">
+                    WordPress
+                </button>
+                <button class="filter-btn px-6 py-2 rounded-lg glassmorphism hover:bg-primary-light/20" data-filter="fullstack">
+                    Full Stack
+                </button>
+                <button class="filter-btn px-6 py-2 rounded-lg glassmorphism hover:bg-primary-light/20" data-filter="react">
+                    React
+                </button>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project items will be dynamically filtered -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-neutral-darkest">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center gap-6 mb-4">
+                <a href="#" class="text-gray-400 hover:text-accent transition-colors">LinkedIn</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition-colors">GitHub</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition-colors">Twitter</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition-colors">Email</a>
+            </div>
+            <p class="text-gray-500 text-sm">
+                © 2024 Portfolio. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="all-projects.js"></script>
+</body>
+</html>
+

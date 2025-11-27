@@ -1,0 +1,1933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Websites That Convert & Scale Your Business | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            light: '#6366F1',
+                            DEFAULT: '#4F46E5',
+                        },
+                        neutral: {
+                            dark: '#0F0F0F',
+                            darker: '#1A1A1A',
+                            darkest: '#27272A',
+                        },
+                        accent: '#2DD4BF',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        h3, h4, h5, h6, p {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        body {
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(to bottom right, #000000, #0F0F25, #1E1E45);
+        }
+        
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+        }
+        
+        .glow-effect-hover:hover {
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.5);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .glassmorphism {
+            background: rgba(15, 15, 15, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .slide-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        .slide-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .blur-shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.3;
+            z-index: 0;
+        }
+        
+        .blur-shape-1 {
+            width: 400px;
+            height: 400px;
+            background: #6366F1;
+            top: 10%;
+            left: 10%;
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        .blur-shape-2 {
+            width: 300px;
+            height: 300px;
+            background: #2DD4BF;
+            bottom: 20%;
+            right: 15%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        
+        .skill-card {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-10px) scale(1.05);
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: scale(1.05);
+        }
+        
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: white;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(-45deg) translate(-5px, 6px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(45deg) translate(-5px, -6px);
+        }
+        
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .mobile-menu.active {
+            max-height: 500px;
+        }
+        
+        /* FAQ Styles */
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+        
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-question {
+            cursor: pointer;
+        }
+        
+        @media (max-width: 640px) {
+            .faq-question {
+                padding: 1rem;
+                flex-wrap: wrap;
+            }
+            
+            .faq-question .flex {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+            
+            .faq-answer div {
+                padding-left: 1rem !important;
+            }
+        }
+        
+        /* Process Section Animations */
+        .process-step {
+            transition: all 0.5s ease;
+        }
+        
+        .process-step:hover {
+            transform: translateY(-10px);
+        }
+        
+        @media (max-width: 1023px) {
+            .process-step {
+                margin-bottom: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glassmorphism border-b border-neutral-darkest">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="#home" class="text-2xl font-bold text-primary-light hover:text-accent transition-colors">
+                    Portfolio
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-accent transition-colors">Home</a>
+                    <a href="#about" class="hover:text-accent transition-colors">About</a>
+                    <a href="#services" class="hover:text-accent transition-colors">Services</a>
+                    <a href="#testimonials" class="hover:text-accent transition-colors">Testimonials</a>
+                    <a href="#pricing" class="hover:text-accent transition-colors">Pricing</a>
+                    <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
+                    <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+                </div>
+                
+                <!-- Mobile Hamburger -->
+                <div class="md:hidden hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="mobile-menu md:hidden" id="mobileMenu">
+                <div class="flex flex-col space-y-4 py-4">
+                    <a href="#home" class="hover:text-accent transition-colors">Home</a>
+                    <a href="#about" class="hover:text-accent transition-colors">About</a>
+                    <a href="#services" class="hover:text-accent transition-colors">Services</a>
+                    <a href="#testimonials" class="hover:text-accent transition-colors">Testimonials</a>
+                    <a href="#pricing" class="hover:text-accent transition-colors">Pricing</a>
+                    <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
+                    <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center relative overflow-hidden pt-20">
+        <div class="blur-shape blur-shape-1"></div>
+        <div class="blur-shape blur-shape-2"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Side: Compelling Headline & CTA -->
+                <div class="fade-in">
+                    <div class="mb-6">
+                        <span class="inline-block px-4 py-2 bg-primary-light/20 rounded-full text-accent text-sm font-semibold mb-4">
+                            🚀 Turn Visitors Into Customers
+                        </span>
+                    </div>
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                        <span class="text-white">Websites That</span>
+                        <br>
+                        <span class="text-accent">Convert & Scale</span>
+                        <br>
+                        <span class="text-primary-light">Your Business</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed">
+                        Stop losing customers to slow, outdated websites. I build <strong class="text-accent">lightning-fast</strong>, 
+                        <strong class="text-primary-light">conversion-optimized</strong> sites that turn visitors into paying customers 
+                        and grow your revenue.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <a href="#contact" class="px-8 py-4 bg-primary-light hover:bg-primary-DEFAULT rounded-lg font-semibold glow-effect-hover transition-all transform hover:scale-105 text-center">
+                            Get Your Free Quote →
+                        </a>
+                        <a href="#projects" class="px-8 py-4 border-2 border-accent text-accent hover:bg-accent hover:text-black rounded-lg font-semibold transition-all transform hover:scale-105 text-center">
+                            See My Work
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-6 text-sm text-gray-400 mb-6">
+                        <div class="flex items-center gap-2">
+                            <span class="text-green-400">✓</span>
+                            <span>Free Consultation</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-green-400">✓</span>
+                            <span>Fast Delivery</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-start">
+                        <a href="#" id="downloadResume" class="glassmorphism px-8 py-4 bg-gradient-to-r from-primary-light/20 to-accent/20 border-2 border-primary-light/50 hover:border-primary-light rounded-xl font-semibold transition-all transform hover:scale-105 flex items-center gap-3 glow-effect-hover relative overflow-hidden group">
+                            <div class="absolute inset-0 bg-gradient-to-r from-primary-light/10 to-accent/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                            <div class="relative z-10 flex items-center gap-3">
+                                <div class="w-10 h-10 bg-gradient-to-br from-primary-light to-accent rounded-lg flex items-center justify-center text-white">
+                                    <i class="fas fa-download"></i>
+                                </div>
+                                <span class="text-white">Download Resume</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Right Side: Trust Building Elements -->
+                <div class="fade-in" style="animation-delay: 0.2s;">
+                    <div class="glassmorphism p-8 rounded-lg space-y-6">
+                        <h3 class="text-2xl font-bold text-accent mb-6">Why Clients Choose Me First</h3>
+                        
+                        <!-- Stats -->
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="text-center p-4 bg-primary-light/10 rounded-lg">
+                                <div class="text-3xl font-bold text-primary-light mb-1">50+</div>
+                                <div class="text-sm text-gray-400">Projects Delivered</div>
+                            </div>
+                            <div class="text-center p-4 bg-accent/10 rounded-lg">
+                                <div class="text-3xl font-bold text-accent mb-1">98%</div>
+                                <div class="text-sm text-gray-400">Client Satisfaction</div>
+                            </div>
+                            <div class="text-center p-4 bg-primary-light/10 rounded-lg">
+                                <div class="text-3xl font-bold text-primary-light mb-1">2-4</div>
+                                <div class="text-sm text-gray-400">Weeks Delivery</div>
+                            </div>
+                            <div class="text-center p-4 bg-accent/10 rounded-lg">
+                                <div class="text-3xl font-bold text-accent mb-1">24/7</div>
+                                <div class="text-sm text-gray-400">Support Available</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Value Propositions -->
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="text-2xl">⚡</div>
+                                <div>
+                                    <h4 class="font-semibold text-white mb-1">Lightning Fast Performance</h4>
+                                    <p class="text-sm text-gray-400">Sites load in under 2 seconds, boosting conversions by 40%+</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="text-2xl">💰</div>
+                                <div>
+                                    <h4 class="font-semibold text-white mb-1">ROI-Focused Development</h4>
+                                    <p class="text-sm text-gray-400">Every feature designed to increase your revenue, not just look pretty</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="text-2xl">🛡️</div>
+                                <div>
+                                    <h4 class="font-semibold text-white mb-1">Future-Proof & Scalable</h4>
+                                    <p class="text-sm text-gray-400">Built to grow with your business, not hold it back</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="text-2xl">🎯</div>
+                                <div>
+                                    <h4 class="font-semibold text-white mb-1">Mobile-First Approach</h4>
+                                    <p class="text-sm text-gray-400">70% of traffic is mobile - your site will dominate on all devices</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Proof -->
+                        <div class="pt-4 border-t border-neutral-darkest">
+                            <p class="text-sm text-gray-400 mb-2">Trusted by businesses worldwide</p>
+                            <div class="flex items-center gap-2">
+                                <div class="flex -space-x-2">
+                                    <div class="w-8 h-8 rounded-full bg-primary-light border-2 border-neutral-darkest"></div>
+                                    <div class="w-8 h-8 rounded-full bg-accent border-2 border-neutral-darkest"></div>
+                                    <div class="w-8 h-8 rounded-full bg-primary-DEFAULT border-2 border-neutral-darkest"></div>
+                                    <div class="w-8 h-8 rounded-full bg-gray-600 border-2 border-neutral-darkest"></div>
+                                </div>
+                                <span class="text-sm text-gray-300 ml-2">50+ Happy Clients</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-16 relative z-10 border-y border-neutral-darkest">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Stat 1 -->
+                <div class="text-center slide-up">
+                    <div class="w-16 h-16 bg-gradient-to-br from-primary-light to-accent rounded-xl flex items-center justify-center text-3xl text-white shadow-lg mx-auto mb-4">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">
+                        <span class="counter" data-target="50">0</span>+
+                    </div>
+                    <p class="text-gray-400 text-sm">Projects Delivered</p>
+                </div>
+                
+                <!-- Stat 2 -->
+                <div class="text-center slide-up">
+                    <div class="w-16 h-16 bg-gradient-to-br from-accent to-primary-light rounded-xl flex items-center justify-center text-3xl text-white shadow-lg mx-auto mb-4">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">
+                        <span class="counter" data-target="45">0</span>+
+                    </div>
+                    <p class="text-gray-400 text-sm">Happy Clients</p>
+                </div>
+                
+                <!-- Stat 3 -->
+                <div class="text-center slide-up">
+                    <div class="w-16 h-16 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-xl flex items-center justify-center text-3xl text-white shadow-lg mx-auto mb-4">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">
+                        <span class="counter" data-target="5">0</span>+
+                    </div>
+                    <p class="text-gray-400 text-sm">Years Experience</p>
+                </div>
+                
+                <!-- Stat 4 -->
+                <div class="text-center slide-up">
+                    <div class="w-16 h-16 bg-gradient-to-br from-accent to-primary-DEFAULT rounded-xl flex items-center justify-center text-3xl text-white shadow-lg mx-auto mb-4">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">
+                        <span class="counter" data-target="100">0</span>K+
+                    </div>
+                    <p class="text-gray-400 text-sm">Lines of Code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 relative z-10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 slide-up">
+                <span class="text-primary-light">Skills</span> <span class="text-accent">&</span> <span class="text-white">Technologies</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Frontend Skills -->
+                <div class="skill-card glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-primary-light/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-primary-light/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-primary-light to-accent rounded-xl flex items-center justify-center text-3xl text-white shadow-lg">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-white">Frontend</h3>
+                                <p class="text-sm text-gray-400">Modern UI Development</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 text-sm leading-relaxed">
+                            Crafting pixel-perfect, responsive interfaces with cutting-edge frameworks. Building fast, accessible, and SEO-optimized user experiences.
+                        </p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fab fa-html5 text-orange-500 text-lg"></i>
+                                    HTML5
+                                </span>
+                                <span class="text-xs text-gray-400">Expert</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-orange-500 to-orange-600 h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fab fa-css3-alt text-blue-500 text-lg"></i>
+                                    CSS3
+                                </span>
+                                <span class="text-xs text-gray-400">Expert</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-blue-500 to-blue-600 h-2 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fab fa-js-square text-yellow-500 text-lg"></i>
+                                    JavaScript
+                                </span>
+                                <span class="text-xs text-gray-400">Advanced</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-yellow-500 to-yellow-600 h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-4 border-t border-neutral-darkest">
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs text-accent border border-primary-light/30">
+                                <i class="fab fa-react mr-1"></i>React
+                            </span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs text-accent border border-primary-light/30">
+                                Tailwind
+                            </span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs text-accent border border-primary-light/30">
+                                TypeScript
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Backend/Database Skills -->
+                <div class="skill-card glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-accent/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-accent/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-accent to-primary-light rounded-xl flex items-center justify-center text-3xl text-white shadow-lg">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-white">Backend & Database</h3>
+                                <p class="text-sm text-gray-400">Data Management</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 text-sm leading-relaxed">
+                            Building robust backend systems with scalable databases. Implementing secure APIs, real-time data synchronization, and efficient data structures.
+                        </p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fas fa-leaf text-green-500 text-lg"></i>
+                                    MongoDB
+                                </span>
+                                <span class="text-xs text-gray-400">Advanced</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-green-500 to-green-600 h-2 rounded-full" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fas fa-server text-purple-500 text-lg"></i>
+                                    Supabase
+                                </span>
+                                <span class="text-xs text-gray-400">Advanced</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-purple-500 to-purple-600 h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fas fa-cloud text-blue-400 text-lg"></i>
+                                    REST APIs
+                                </span>
+                                <span class="text-xs text-gray-400">Expert</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-blue-400 to-blue-500 h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-4 border-t border-neutral-darkest">
+                            <span class="px-3 py-1 bg-accent/20 rounded-full text-xs text-accent border border-accent/30">
+                                PostgreSQL
+                            </span>
+                            <span class="px-3 py-1 bg-accent/20 rounded-full text-xs text-accent border border-accent/30">
+                                Firebase
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- WordPress Skills -->
+                <div class="skill-card glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-primary-DEFAULT/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-primary-DEFAULT/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-xl flex items-center justify-center text-3xl text-white shadow-lg">
+                                <i class="fab fa-wordpress"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-white">WordPress & PHP</h3>
+                                <p class="text-sm text-gray-400">CMS Development</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 mb-6 text-sm leading-relaxed">
+                            Creating custom WordPress solutions from scratch. Building themes, plugins, and e-commerce sites with clean, maintainable PHP code.
+                        </p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fab fa-wordpress text-blue-600 text-lg"></i>
+                                    WordPress
+                                </span>
+                                <span class="text-xs text-gray-400">Expert</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-blue-600 to-blue-700 h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fab fa-php text-indigo-500 text-lg"></i>
+                                    PHP
+                                </span>
+                                <span class="text-xs text-gray-400">Advanced</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-indigo-500 to-indigo-600 h-2 rounded-full" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-300 flex items-center gap-2">
+                                    <i class="fas fa-palette text-pink-500 text-lg"></i>
+                                    Custom Themes
+                                </span>
+                                <span class="text-xs text-gray-400">Expert</span>
+                            </div>
+                            <div class="w-full bg-neutral-darkest rounded-full h-2">
+                                <div class="bg-gradient-to-r from-pink-500 to-pink-600 h-2 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-4 border-t border-neutral-darkest">
+                            <span class="px-3 py-1 bg-primary-DEFAULT/20 rounded-full text-xs text-accent border border-primary-DEFAULT/30">
+                                <i class="fas fa-plug mr-1"></i>Plugins
+                            </span>
+                            <span class="px-3 py-1 bg-primary-DEFAULT/20 rounded-full text-xs text-accent border border-primary-DEFAULT/30">
+                                WooCommerce
+                            </span>
+                            <span class="px-3 py-1 bg-primary-DEFAULT/20 rounded-full text-xs text-accent border border-primary-DEFAULT/30">
+                                Elementor
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative z-10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 slide-up">
+                About <span class="text-primary-light">Me</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <!-- Left Side: Text Content -->
+                <div class="slide-up space-y-6">
+                    <div class="glassmorphism p-8 rounded-xl border border-primary-light/20">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-primary-light to-accent rounded-lg flex items-center justify-center text-xl text-white flex-shrink-0">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-white mb-3">Who I Am</h3>
+                                <p class="text-gray-300 leading-relaxed">
+                                    I'm a results-driven web developer who transforms business challenges into high-performing digital solutions. 
+                                    With a unique blend of modern frontend expertise and WordPress mastery, I create websites that don't just 
+                                    look great—they drive revenue and scale businesses.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-xl border border-accent/20">
+                        <div class="flex items-start gap-4 mb-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-accent to-primary-light rounded-lg flex items-center justify-center text-xl text-white flex-shrink-0">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-white mb-3">My Approach</h3>
+                                <p class="text-gray-300 leading-relaxed">
+                                    Every project starts with understanding your business goals. I combine cutting-edge React applications 
+                                    with powerful WordPress solutions, ensuring your website is fast, secure, and optimized for conversions. 
+                                    Clean code, pixel-perfect design, and measurable results—that's my promise.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="glassmorphism p-8 rounded-xl border border-primary-DEFAULT/20">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-lg flex items-center justify-center text-xl text-white flex-shrink-0">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-white mb-3">Why Work With Me</h3>
+                                <p class="text-gray-300 leading-relaxed">
+                                    I stay ahead of the curve with the latest web technologies while maintaining a focus on what matters most: 
+                                    your ROI. From custom WordPress themes to complex React applications, I deliver solutions that exceed 
+                                    expectations and create lasting digital impact.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Side: Feature Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 slide-up">
+                    <!-- Frontend Card -->
+                    <div class="glassmorphism p-6 rounded-xl glow-effect-hover border border-primary-light/20 relative overflow-hidden group floating">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-primary-light/10 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
+                        <div class="relative z-10">
+                            <div class="w-14 h-14 bg-gradient-to-br from-primary-light to-accent rounded-xl flex items-center justify-center text-2xl text-white mb-4 shadow-lg">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-2">Frontend Excellence</h4>
+                            <p class="text-sm text-gray-400 mb-4">
+                                React, JavaScript, and modern frameworks
+                            </p>
+                            <div class="flex items-center gap-2 text-xs text-accent">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Pixel-Perfect UI</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-accent mt-2">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Responsive Design</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-accent mt-2">
+                                <i class="fas fa-check-circle"></i>
+                                <span>SEO Optimized</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- WordPress Card -->
+                    <div class="glassmorphism p-6 rounded-xl glow-effect-hover border border-accent/20 relative overflow-hidden group floating" style="animation-delay: 0.5s;">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-accent/10 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
+                        <div class="relative z-10">
+                            <div class="w-14 h-14 bg-gradient-to-br from-accent to-primary-light rounded-xl flex items-center justify-center text-2xl text-white mb-4 shadow-lg">
+                                <i class="fab fa-wordpress"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-2">WordPress Mastery</h4>
+                            <p class="text-sm text-gray-400 mb-4">
+                                Custom themes, plugins, and e-commerce
+                            </p>
+                            <div class="flex items-center gap-2 text-xs text-accent">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Custom Development</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-accent mt-2">
+                                <i class="fas fa-check-circle"></i>
+                                <span>WooCommerce Expert</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-accent mt-2">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Performance Tuned</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Design Card -->
+                    <div class="glassmorphism p-6 rounded-xl glow-effect-hover border border-primary-DEFAULT/20 relative overflow-hidden group floating" style="animation-delay: 1s;">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-primary-DEFAULT/10 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
+                        <div class="relative z-10">
+                            <div class="w-14 h-14 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-xl flex items-center justify-center text-2xl text-white mb-4 shadow-lg">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-2">Creative Design</h4>
+                            <p class="text-sm text-gray-400 mb-4">
+                                UI/UX focused on conversions
+                            </p>
+                            <div class="flex items-center gap-2 text-xs text-accent">
+                                <i class="fas fa-check-circle"></i>
+                                <span>User-Centered</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-accent mt-2">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Conversion Optimized</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-accent mt-2">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Brand Aligned</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Performance Card -->
+                    <div class="glassmorphism p-6 rounded-xl glow-effect-hover border border-accent/20 relative overflow-hidden group floating" style="animation-delay: 1.5s;">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-accent/10 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
+                        <div class="relative z-10">
+                            <div class="w-14 h-14 bg-gradient-to-br from-accent to-primary-DEFAULT rounded-xl flex items-center justify-center text-2xl text-white mb-4 shadow-lg">
+                                <i class="fas fa-tachometer-alt"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-2">Lightning Fast</h4>
+                            <p class="text-sm text-gray-400 mb-4">
+                                Optimized for speed and performance
+                            </p>
+                            <div class="flex items-center gap-2 text-xs text-accent">
+                                <i class="fas fa-check-circle"></i>
+                                <span>&lt;2s Load Time</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-accent mt-2">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Core Web Vitals</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-accent mt-2">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Mobile Optimized</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 relative z-10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 slide-up">
+                My <span class="text-primary-light">Services</span>
+            </h2>
+            <p class="text-center text-gray-400 mb-12 slide-up">Comprehensive web development solutions tailored to your needs</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Frontend Development -->
+                <div class="service-card glassmorphism p-8 rounded-xl border border-primary-light/20 glow-effect-hover slide-up relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-primary-light/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="w-20 h-20 bg-gradient-to-br from-primary-light to-accent rounded-xl flex items-center justify-center text-4xl text-white shadow-lg mx-auto mb-6 transform group-hover:rotate-6 transition-transform">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-center text-white">Frontend Development</h3>
+                        <p class="text-gray-300 text-center mb-6 text-sm leading-relaxed">
+                            Building responsive, interactive user interfaces with modern frameworks and best practices.
+                        </p>
+                        <div class="space-y-2 pt-4 border-t border-neutral-darkest">
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>React & Next.js</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Responsive Design</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Performance Optimization</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>SEO Friendly</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- WordPress Development -->
+                <div class="service-card glassmorphism p-8 rounded-xl border border-accent/20 glow-effect-hover slide-up relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-accent/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="w-20 h-20 bg-gradient-to-br from-accent to-primary-light rounded-xl flex items-center justify-center text-4xl text-white shadow-lg mx-auto mb-6 transform group-hover:rotate-6 transition-transform">
+                            <i class="fab fa-wordpress"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-center text-white">WordPress Development</h3>
+                        <p class="text-gray-300 text-center mb-6 text-sm leading-relaxed">
+                            Custom themes, plugins, and WordPress solutions tailored to your business needs.
+                        </p>
+                        <div class="space-y-2 pt-4 border-t border-neutral-darkest">
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Custom Themes</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Plugin Development</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>WooCommerce Setup</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Site Maintenance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Custom Web Apps -->
+                <div class="service-card glassmorphism p-8 rounded-xl border border-primary-DEFAULT/20 glow-effect-hover slide-up relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-primary-DEFAULT/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="w-20 h-20 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-xl flex items-center justify-center text-4xl text-white shadow-lg mx-auto mb-6 transform group-hover:rotate-6 transition-transform">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-center text-white">Custom Web Apps</h3>
+                        <p class="text-gray-300 text-center mb-6 text-sm leading-relaxed">
+                            Full-stack web applications built from scratch with scalable architecture.
+                        </p>
+                        <div class="space-y-2 pt-4 border-t border-neutral-darkest">
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Full-Stack Solutions</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>API Development</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Scalable Architecture</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Cloud Deployment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Database Integrations -->
+                <div class="service-card glassmorphism p-8 rounded-xl border border-accent/20 glow-effect-hover slide-up relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-accent/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="w-20 h-20 bg-gradient-to-br from-accent to-primary-DEFAULT rounded-xl flex items-center justify-center text-4xl text-white shadow-lg mx-auto mb-6 transform group-hover:rotate-6 transition-transform">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-center text-white">Database Integrations</h3>
+                        <p class="text-gray-300 text-center mb-6 text-sm leading-relaxed">
+                            Seamless database solutions with MongoDB, Supabase, and other modern databases.
+                        </p>
+                        <div class="space-y-2 pt-4 border-t border-neutral-darkest">
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>MongoDB & Supabase</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Real-time Sync</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Data Migration</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs text-gray-400">
+                                <i class="fas fa-check text-accent"></i>
+                                <span>Backup & Security</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process/Workflow Section -->
+    <section id="process" class="py-20 relative z-10 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 slide-up">
+                My <span class="text-primary-light">Process</span>
+            </h2>
+            <p class="text-center text-gray-400 mb-12 slide-up">How I transform your ideas into successful digital solutions</p>
+            
+            <div class="max-w-6xl mx-auto">
+                <!-- Desktop: Horizontal Timeline -->
+                <div class="hidden lg:block relative">
+                    <!-- Connecting Line -->
+                    <div class="absolute top-24 left-0 right-0 h-1 bg-gradient-to-r from-primary-light via-accent to-primary-DEFAULT opacity-20"></div>
+                    
+                    <div class="grid grid-cols-4 gap-8 relative">
+                        <!-- Step 1 -->
+                        <div class="process-step glassmorphism p-8 rounded-2xl border border-primary-light/20 glow-effect-hover slide-up relative overflow-hidden group">
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-primary-light/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+                            <div class="relative z-10 text-center">
+                                <div class="w-20 h-20 bg-gradient-to-br from-primary-light to-accent rounded-2xl flex items-center justify-center text-4xl text-white shadow-lg mx-auto mb-6 transform group-hover:rotate-12 group-hover:scale-110 transition-all duration-500">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <div class="flex items-center justify-center gap-2 mb-4">
+                                    <span class="text-sm font-bold text-accent bg-accent/20 px-3 py-1 rounded-full">01</span>
+                                    <h3 class="text-2xl font-bold text-white">Discovery</h3>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Understanding your business goals, target audience, and project requirements through detailed consultation.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 2 -->
+                        <div class="process-step glassmorphism p-8 rounded-2xl border border-accent/20 glow-effect-hover slide-up relative overflow-hidden group" style="animation-delay: 0.1s;">
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-accent/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+                            <div class="relative z-10 text-center">
+                                <div class="w-20 h-20 bg-gradient-to-br from-accent to-primary-light rounded-2xl flex items-center justify-center text-4xl text-white shadow-lg mx-auto mb-6 transform group-hover:rotate-12 group-hover:scale-110 transition-all duration-500">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <div class="flex items-center justify-center gap-2 mb-4">
+                                    <span class="text-sm font-bold text-accent bg-accent/20 px-3 py-1 rounded-full">02</span>
+                                    <h3 class="text-2xl font-bold text-white">Design</h3>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Creating wireframes, mockups, and prototypes that align with your brand and optimize user experience.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 3 -->
+                        <div class="process-step glassmorphism p-8 rounded-2xl border border-primary-DEFAULT/20 glow-effect-hover slide-up relative overflow-hidden group" style="animation-delay: 0.2s;">
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-primary-DEFAULT/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+                            <div class="relative z-10 text-center">
+                                <div class="w-20 h-20 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-2xl flex items-center justify-center text-4xl text-white shadow-lg mx-auto mb-6 transform group-hover:rotate-12 group-hover:scale-110 transition-all duration-500">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <div class="flex items-center justify-center gap-2 mb-4">
+                                    <span class="text-sm font-bold text-accent bg-accent/20 px-3 py-1 rounded-full">03</span>
+                                    <h3 class="text-2xl font-bold text-white">Development</h3>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Building your solution with clean, scalable code using modern technologies and best practices.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 4 -->
+                        <div class="process-step glassmorphism p-8 rounded-2xl border border-accent/20 glow-effect-hover slide-up relative overflow-hidden group" style="animation-delay: 0.3s;">
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-accent/10 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+                            <div class="relative z-10 text-center">
+                                <div class="w-20 h-20 bg-gradient-to-br from-accent to-primary-DEFAULT rounded-2xl flex items-center justify-center text-4xl text-white shadow-lg mx-auto mb-6 transform group-hover:rotate-12 group-hover:scale-110 transition-all duration-500">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <div class="flex items-center justify-center gap-2 mb-4">
+                                    <span class="text-sm font-bold text-accent bg-accent/20 px-3 py-1 rounded-full">04</span>
+                                    <h3 class="text-2xl font-bold text-white">Launch</h3>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Testing, optimization, deployment, and ongoing support to ensure your project's success.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mobile/Tablet: Vertical Stack -->
+                <div class="lg:hidden space-y-6">
+                    <!-- Step 1 -->
+                    <div class="glassmorphism p-6 rounded-xl border border-primary-light/20 glow-effect-hover slide-up relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-primary-light/10 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
+                        <div class="relative z-10 flex items-start gap-4">
+                            <div class="w-16 h-16 bg-gradient-to-br from-primary-light to-accent rounded-xl flex items-center justify-center text-3xl text-white shadow-lg flex-shrink-0 transform group-hover:rotate-6 transition-transform">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="text-xs font-bold text-accent bg-accent/20 px-2 py-1 rounded">01</span>
+                                    <h3 class="text-xl font-bold text-white">Discovery</h3>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Understanding your business goals, target audience, and project requirements through detailed consultation.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="glassmorphism p-6 rounded-xl border border-accent/20 glow-effect-hover slide-up relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-accent/10 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
+                        <div class="relative z-10 flex items-start gap-4">
+                            <div class="w-16 h-16 bg-gradient-to-br from-accent to-primary-light rounded-xl flex items-center justify-center text-3xl text-white shadow-lg flex-shrink-0 transform group-hover:rotate-6 transition-transform">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="text-xs font-bold text-accent bg-accent/20 px-2 py-1 rounded">02</span>
+                                    <h3 class="text-xl font-bold text-white">Design</h3>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Creating wireframes, mockups, and prototypes that align with your brand and optimize user experience.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="glassmorphism p-6 rounded-xl border border-primary-DEFAULT/20 glow-effect-hover slide-up relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-primary-DEFAULT/10 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
+                        <div class="relative z-10 flex items-start gap-4">
+                            <div class="w-16 h-16 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-xl flex items-center justify-center text-3xl text-white shadow-lg flex-shrink-0 transform group-hover:rotate-6 transition-transform">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="text-xs font-bold text-accent bg-accent/20 px-2 py-1 rounded">03</span>
+                                    <h3 class="text-xl font-bold text-white">Development</h3>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Building your solution with clean, scalable code using modern technologies and best practices.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="glassmorphism p-6 rounded-xl border border-accent/20 glow-effect-hover slide-up relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-accent/10 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
+                        <div class="relative z-10 flex items-start gap-4">
+                            <div class="w-16 h-16 bg-gradient-to-br from-accent to-primary-DEFAULT rounded-xl flex items-center justify-center text-3xl text-white shadow-lg flex-shrink-0 transform group-hover:rotate-6 transition-transform">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="text-xs font-bold text-accent bg-accent/20 px-2 py-1 rounded">04</span>
+                                    <h3 class="text-xl font-bold text-white">Launch</h3>
+                                </div>
+                                <p class="text-gray-300 text-sm leading-relaxed">
+                                    Testing, optimization, deployment, and ongoing support to ensure your project's success.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 relative z-10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 slide-up">
+                Client <span class="text-primary-light">Testimonials</span>
+            </h2>
+            <p class="text-center text-gray-400 mb-12 slide-up">Trusted by businesses across Asia, Gulf, and Europe</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Asia Testimonial 1 - Singapore -->
+                <div class="glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-primary-light/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-primary-light/10 rounded-full -mr-10 -mt-10 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-14 h-14 bg-gradient-to-br from-primary-light to-accent rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Rajesh Kumar</h4>
+                                <p class="text-sm text-gray-400">CEO, TechVenture SG</p>
+                                <div class="flex items-center gap-1 mt-1">
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-xs px-2 py-1 bg-primary-light/20 text-accent rounded-full">
+                                <i class="fas fa-map-marker-alt mr-1"></i>Singapore
+                            </span>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed italic">
+                            "Working with this developer transformed our online presence. Our website load time improved by 60%, and conversions increased by 45% in just 3 months. Exceptional attention to detail and always available for support."
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Gulf Testimonial 1 - UAE -->
+                <div class="glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-accent/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-accent/10 rounded-full -mr-10 -mt-10 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-14 h-14 bg-gradient-to-br from-accent to-primary-light rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Ahmed Al-Mansoori</h4>
+                                <p class="text-sm text-gray-400">Director, Dubai Digital Solutions</p>
+                                <div class="flex items-center gap-1 mt-1">
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-xs px-2 py-1 bg-accent/20 text-accent rounded-full">
+                                <i class="fas fa-map-marker-alt mr-1"></i>Dubai, UAE
+                            </span>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed italic">
+                            "The WordPress e-commerce site delivered exceeded all expectations. Professional, punctual, and the custom WooCommerce integration is flawless. Our sales have increased by 70% since launch. Highly recommended!"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Europe Testimonial 1 - UK -->
+                <div class="glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-primary-DEFAULT/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-primary-DEFAULT/10 rounded-full -mr-10 -mt-10 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-14 h-14 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Emma Thompson</h4>
+                                <p class="text-sm text-gray-400">Founder, London Creative Agency</p>
+                                <div class="flex items-center gap-1 mt-1">
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-xs px-2 py-1 bg-primary-DEFAULT/20 text-accent rounded-full">
+                                <i class="fas fa-map-marker-alt mr-1"></i>London, UK
+                            </span>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed italic">
+                            "Outstanding React development work! The application is fast, beautifully designed, and the code quality is exceptional. Delivered ahead of schedule and provided excellent ongoing support. Truly professional service."
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Asia Testimonial 2 - India -->
+                <div class="glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-primary-light/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-primary-light/10 rounded-full -mr-10 -mt-10 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-14 h-14 bg-gradient-to-br from-primary-light to-accent rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Priya Sharma</h4>
+                                <p class="text-sm text-gray-400">CTO, Mumbai Tech Innovations</p>
+                                <div class="flex items-center gap-1 mt-1">
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-xs px-2 py-1 bg-primary-light/20 text-accent rounded-full">
+                                <i class="fas fa-map-marker-alt mr-1"></i>Mumbai, India
+                            </span>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed italic">
+                            "The custom WordPress theme and plugin development was outstanding. Clean, optimized code that improved our site speed by 50%. Great communication throughout the project. Will definitely work together again!"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Gulf Testimonial 2 - Saudi Arabia -->
+                <div class="glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-accent/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-accent/10 rounded-full -mr-10 -mt-10 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-14 h-14 bg-gradient-to-br from-accent to-primary-light rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Khalid Al-Rashid</h4>
+                                <p class="text-sm text-gray-400">Owner, Riyadh Business Hub</p>
+                                <div class="flex items-center gap-1 mt-1">
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-xs px-2 py-1 bg-accent/20 text-accent rounded-full">
+                                <i class="fas fa-map-marker-alt mr-1"></i>Riyadh, Saudi Arabia
+                            </span>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed italic">
+                            "Professional service from start to finish. The website redesign increased our online inquiries by 85%. Fast response times, excellent technical skills, and very reasonable pricing. Highly satisfied with the results!"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Europe Testimonial 2 - Germany -->
+                <div class="glassmorphism p-8 rounded-xl glow-effect-hover slide-up border border-primary-DEFAULT/20 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-primary-DEFAULT/10 rounded-full -mr-10 -mt-10 group-hover:scale-150 transition-transform duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-14 h-14 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Marcus Weber</h4>
+                                <p class="text-sm text-gray-400">Managing Director, Berlin Digital</p>
+                                <div class="flex items-center gap-1 mt-1">
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                    <span class="text-yellow-400"><i class="fas fa-star text-xs"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-xs px-2 py-1 bg-primary-DEFAULT/20 text-accent rounded-full">
+                                <i class="fas fa-map-marker-alt mr-1"></i>Berlin, Germany
+                            </span>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed italic">
+                            "The MongoDB and Supabase integration was executed perfectly. The application handles high traffic seamlessly, and the code quality is production-ready. Excellent developer with deep technical expertise!"
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 relative z-10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 slide-up">
+                Pricing <span class="text-primary-light">Plans</span>
+            </h2>
+            <p class="text-center text-gray-400 mb-12 slide-up">Choose the perfect plan for your business needs</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Starter Plan -->
+                <div class="glassmorphism p-8 rounded-xl border border-neutral-darkest glow-effect-hover slide-up relative">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-primary-light to-accent rounded-xl flex items-center justify-center text-2xl text-white shadow-lg mx-auto mb-4">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Starter</h3>
+                        <p class="text-gray-400 text-sm mb-4">Perfect for small businesses</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-white">$999</span>
+                            <span class="text-gray-400 text-lg">/project</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">5-10 Page Website</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Responsive Design</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Basic SEO Setup</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Contact Form</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">2 Weeks Delivery</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">30 Days Support</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#contact" class="block w-full px-6 py-3 border-2 border-primary-light text-primary-light hover:bg-primary-light hover:text-white rounded-lg font-semibold text-center transition-all">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Professional Plan (Popular) -->
+                <div class="glassmorphism p-8 rounded-xl border-2 border-accent glow-effect-hover slide-up relative transform scale-105 md:scale-105">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-accent text-black px-4 py-1 rounded-full text-xs font-bold">
+                            MOST POPULAR
+                        </span>
+                    </div>
+                    
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-accent to-primary-light rounded-xl flex items-center justify-center text-2xl text-white shadow-lg mx-auto mb-4">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Professional</h3>
+                        <p class="text-gray-400 text-sm mb-4">Ideal for growing businesses</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-white">$2,499</span>
+                            <span class="text-gray-400 text-lg">/project</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">15-25 Page Website</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Custom WordPress Theme</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Advanced SEO & Analytics</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">E-commerce Integration</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Database Integration</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">3-4 Weeks Delivery</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">60 Days Support</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Performance Optimization</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#contact" class="block w-full px-6 py-3 bg-accent hover:bg-accent/90 text-black rounded-lg font-semibold text-center transition-all">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="glassmorphism p-8 rounded-xl border border-neutral-darkest glow-effect-hover slide-up relative">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-xl flex items-center justify-center text-2xl text-white shadow-lg mx-auto mb-4">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Enterprise</h3>
+                        <p class="text-gray-400 text-sm mb-4">For large-scale projects</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-white">Custom</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Unlimited Pages</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Custom React Application</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Full-Stack Development</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">API Development</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Advanced Database Solutions</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Dedicated Project Manager</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">6+ Months Support</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-300 text-sm">Priority 24/7 Support</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#contact" class="block w-full px-6 py-3 border-2 border-primary-DEFAULT text-primary-DEFAULT hover:bg-primary-DEFAULT hover:text-white rounded-lg font-semibold text-center transition-all">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 slide-up">
+                <p class="text-gray-400 mb-4">All plans include:</p>
+                <div class="flex flex-wrap justify-center gap-6 text-sm">
+                    <span class="flex items-center gap-2 text-gray-300">
+                        <i class="fas fa-check text-accent"></i>
+                        Free Consultation
+                    </span>
+                    <span class="flex items-center gap-2 text-gray-300">
+                        <i class="fas fa-check text-accent"></i>
+                        Source Code Included
+                    </span>
+                    <span class="flex items-center gap-2 text-gray-300">
+                        <i class="fas fa-check text-accent"></i>
+                        Mobile Responsive
+                    </span>
+                    <span class="flex items-center gap-2 text-gray-300">
+                        <i class="fas fa-check text-accent"></i>
+                        Browser Compatibility
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="py-20 relative z-10">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center mb-16 slide-up">
+                <h2 class="text-4xl md:text-5xl font-bold">
+                    Featured <span class="text-primary-light">Projects</span>
+                </h2>
+                <a href="all-projects.html" class="text-accent hover:text-primary-light transition-colors">
+                    View All Projects →
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card glassmorphism rounded-lg overflow-hidden glow-effect-hover slide-up">
+                    <div class="h-48 bg-gradient-to-br from-primary-light to-accent flex items-center justify-center">
+                        <span class="text-6xl">🌐</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-3 text-accent">E-Commerce Platform</h3>
+                        <p class="text-gray-300 mb-4">
+                            A modern e-commerce solution built with React and MongoDB, featuring real-time inventory management.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">React</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">MongoDB</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">Tailwind</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-primary-light hover:bg-primary-DEFAULT rounded text-sm transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="px-4 py-2 border border-accent text-accent hover:bg-accent hover:text-black rounded text-sm transition-colors">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card glassmorphism rounded-lg overflow-hidden glow-effect-hover slide-up">
+                    <div class="h-48 bg-gradient-to-br from-accent to-primary-light flex items-center justify-center">
+                        <span class="text-6xl">📱</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-3 text-accent">WordPress Custom Theme</h3>
+                        <p class="text-gray-300 mb-4">
+                            A fully responsive WordPress theme with custom post types and advanced admin panel.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">WordPress</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">PHP</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">CSS</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-primary-light hover:bg-primary-DEFAULT rounded text-sm transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="px-4 py-2 border border-accent text-accent hover:bg-accent hover:text-black rounded text-sm transition-colors">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card glassmorphism rounded-lg overflow-hidden glow-effect-hover slide-up">
+                    <div class="h-48 bg-gradient-to-br from-primary-DEFAULT to-accent flex items-center justify-center">
+                        <span class="text-6xl">⚡</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-3 text-accent">Task Management App</h3>
+                        <p class="text-gray-300 mb-4">
+                            A collaborative task management application with real-time updates using Supabase.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">React</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">Supabase</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">JavaScript</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-primary-light hover:bg-primary-DEFAULT rounded text-sm transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="px-4 py-2 border border-accent text-accent hover:bg-accent hover:text-black rounded text-sm transition-colors">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="project-card glassmorphism rounded-lg overflow-hidden glow-effect-hover slide-up">
+                    <div class="h-48 bg-gradient-to-br from-accent to-primary-DEFAULT flex items-center justify-center">
+                        <span class="text-6xl">🎨</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-3 text-accent">Portfolio Website</h3>
+                        <p class="text-gray-300 mb-4">
+                            A beautiful portfolio website with smooth animations and modern design principles.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">HTML</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">CSS</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">JavaScript</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-primary-light hover:bg-primary-DEFAULT rounded text-sm transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="px-4 py-2 border border-accent text-accent hover:bg-accent hover:text-black rounded text-sm transition-colors">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="project-card glassmorphism rounded-lg overflow-hidden glow-effect-hover slide-up">
+                    <div class="h-48 bg-gradient-to-br from-primary-light to-primary-DEFAULT flex items-center justify-center">
+                        <span class="text-6xl">🛒</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-3 text-accent">Shopping Cart App</h3>
+                        <p class="text-gray-300 mb-4">
+                            A feature-rich shopping cart with payment integration and inventory management.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">React</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">MongoDB</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">Node.js</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-primary-light hover:bg-primary-DEFAULT rounded text-sm transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="px-4 py-2 border border-accent text-accent hover:bg-accent hover:text-black rounded text-sm transition-colors">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="project-card glassmorphism rounded-lg overflow-hidden glow-effect-hover slide-up">
+                    <div class="h-48 bg-gradient-to-br from-primary-DEFAULT to-accent flex items-center justify-center">
+                        <span class="text-6xl">📊</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-3 text-accent">Analytics Dashboard</h3>
+                        <p class="text-gray-300 mb-4">
+                            A comprehensive analytics dashboard with real-time data visualization and reporting.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">React</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">Supabase</span>
+                            <span class="px-3 py-1 bg-primary-light/20 rounded-full text-xs">Charts.js</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="px-4 py-2 bg-primary-light hover:bg-primary-DEFAULT rounded text-sm transition-colors">
+                                Live Demo
+                            </a>
+                            <a href="#" class="px-4 py-2 border border-accent text-accent hover:bg-accent hover:text-black rounded text-sm transition-colors">
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 relative z-10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 slide-up">
+                Frequently Asked <span class="text-primary-light">Questions</span>
+            </h2>
+            <p class="text-center text-gray-400 mb-12 slide-up">Everything you need to know about working with me</p>
+            
+            <div class="max-w-4xl mx-auto space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item glassmorphism rounded-xl border border-neutral-darkest overflow-hidden slide-up">
+                    <button class="faq-question w-full px-6 py-5 flex items-center justify-between text-left hover:bg-neutral-darker/50 transition-colors group">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-gradient-to-br from-primary-light to-accent rounded-lg flex items-center justify-center text-white flex-shrink-0">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <span class="text-lg font-semibold text-white">How long does a typical project take?</span>
+                        </div>
+                        <i class="fas fa-chevron-down text-accent transform transition-transform group-hover:scale-110"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-5 pl-20">
+                            <p class="text-gray-300 leading-relaxed">
+                                Project timelines vary based on complexity. A simple website typically takes 2-3 weeks, while custom web applications can take 4-8 weeks. I provide detailed timelines during our initial consultation and keep you updated throughout the process.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="faq-item glassmorphism rounded-xl border border-neutral-darkest overflow-hidden slide-up">
+                    <button class="faq-question w-full px-6 py-5 flex items-center justify-between text-left hover:bg-neutral-darker/50 transition-colors group">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-gradient-to-br from-accent to-primary-light rounded-lg flex items-center justify-center text-white flex-shrink-0">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <span class="text-lg font-semibold text-white">What's included in the pricing?</span>
+                        </div>
+                        <i class="fas fa-chevron-down text-accent transform transition-transform group-hover:scale-110"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-5 pl-20">
+                            <p class="text-gray-300 leading-relaxed">
+                                All plans include responsive design, source code, basic SEO setup, and post-launch support. Higher-tier plans include custom features, database integration, e-commerce functionality, and extended support periods. I provide detailed breakdowns before starting any project.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="faq-item glassmorphism rounded-xl border border-neutral-darkest overflow-hidden slide-up">
+                    <button class="faq-question w-full px-6 py-5 flex items-center justify-between text-left hover:bg-neutral-darker/50 transition-colors group">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-gradient-to-br from-primary-DEFAULT to-accent rounded-lg flex items-center justify-center text-white flex-shrink-0">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <span class="text-lg font-semibold text-white">Do you provide ongoing maintenance?</span>
+                        </div>
+                        <i class="fas fa-chevron-down text-accent transform transition-transform group-hover:scale-110"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-5 pl-20">
+                            <p class="text-gray-300 leading-relaxed">
+                                Yes! All projects include a support period (30-60 days depending on plan). After that, I offer flexible maintenance packages for updates, security patches, and feature additions. I'm also available for one-time fixes and improvements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="faq-item glassmorphism rounded-xl border border-neutral-darkest overflow-hidden slide-up">
+                    <button class="faq-question w-full px-6 py-5 flex items-center justify-between text-left hover:bg-neutral-darker/50 transition-colors group">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-gradient-to-br from-accent to-primary-DEFAULT rounded-lg flex items-center justify-center text-white flex-shrink-0">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <span class="text-lg font-semibold text-white">Can you work with my existing website?</span>
+                        </div>
+                        <i class="fas fa-chevron-down text-accent transform transition-transform group-hover:scale-110"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-5 pl-20">
+                            <p class="text-gray-300 leading-relaxed">
+                                Absolutely! I specialize in website redesigns, migrations, and improvements. Whether you need a WordPress site upgraded, a React app refactored, or performance optimization, I can work with your existing codebase and improve it.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="faq-item glassmorphism rounded-xl border border-neutral-darkest overflow-hidden slide-up">
+                    <button class="faq-question w-full px-6 py-5 flex items-center justify-between text-left hover:bg-neutral-darker/50 transition-colors group">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-gradient-to-br from-primary-light to-accent rounded-lg flex items-center justify-center text-white flex-shrink-0">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <span class="text-lg font-semibold text-white">What payment methods do you accept?</span>
+                        </div>
+                        <i class="fas fa-chevron-down text-accent transform transition-transform group-hover:scale-110"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-5 pl-20">
+                            <p class="text-gray-300 leading-relaxed">
+                                I accept payments via bank transfer, PayPal, and major credit cards. Typically, I require 50% upfront to begin work and 50% upon completion. For larger projects, we can arrange milestone-based payments.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 6 -->
+                <div class="faq-item glassmorphism rounded-xl border border-neutral-darkest overflow-hidden slide-up">
+                    <button class="faq-question w-full px-6 py-5 flex items-center justify-between text-left hover:bg-neutral-darker/50 transition-colors group">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-gradient-to-br from-accent to-primary-light rounded-lg flex items-center justify-center text-white flex-shrink-0">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <span class="text-lg font-semibold text-white">How do revisions work?</span>
+                        </div>
+                        <i class="fas fa-chevron-down text-accent transform transition-transform group-hover:scale-110"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-5 pl-20">
+                            <p class="text-gray-300 leading-relaxed">
+                                I include 2-3 rounds of revisions in all projects to ensure everything meets your expectations. Additional revisions can be arranged if needed. I believe in getting it right, so I'm committed to making sure you're completely satisfied with the final result.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 relative z-10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 slide-up">
+                Get In <span class="text-primary-light">Touch</span>
+            </h2>
+            
+            <div class="max-w-2xl mx-auto">
+                <form id="contactForm" class="glassmorphism p-8 rounded-lg slide-up">
+                    <div class="mb-6">
+                        <label for="name" class="block mb-2 text-accent font-semibold">Name</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            required
+                            class="w-full px-4 py-3 bg-neutral-darker border border-neutral-darkest rounded-lg focus:outline-none focus:border-primary-light focus:ring-2 focus:ring-primary-light/50 transition-all"
+                            placeholder="Your Name"
+                        >
+                        <span class="text-red-400 text-sm hidden" id="nameError">Name is required</span>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="email" class="block mb-2 text-accent font-semibold">Email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            required
+                            class="w-full px-4 py-3 bg-neutral-darker border border-neutral-darkest rounded-lg focus:outline-none focus:border-primary-light focus:ring-2 focus:ring-primary-light/50 transition-all"
+                            placeholder="your.email@example.com"
+                        >
+                        <span class="text-red-400 text-sm hidden" id="emailError">Valid email is required</span>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="message" class="block mb-2 text-accent font-semibold">Message</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            rows="5" 
+                            required
+                            class="w-full px-4 py-3 bg-neutral-darker border border-neutral-darkest rounded-lg focus:outline-none focus:border-primary-light focus:ring-2 focus:ring-primary-light/50 transition-all resize-none"
+                            placeholder="Your message here..."
+                        ></textarea>
+                        <span class="text-red-400 text-sm hidden" id="messageError">Message is required</span>
+                    </div>
+                    
+                    <button 
+                        type="submit" 
+                        class="w-full px-8 py-4 bg-primary-light hover:bg-primary-DEFAULT rounded-lg font-semibold glow-effect-hover transition-all transform hover:scale-105"
+                    >
+                        Send Message
+                    </button>
+                    
+                    <div id="formSuccess" class="mt-4 text-green-400 text-center hidden">
+                        Message sent successfully!
+                    </div>
+                </form>
+                
+                <div class="mt-8 text-center slide-up">
+                    <p class="text-gray-300 mb-4">Or reach out directly:</p>
+                    <div class="flex justify-center gap-6">
+                        <a href="mailto:your.email@example.com" class="text-accent hover:text-primary-light transition-colors">
+                            📧 Email
+                        </a>
+                        <a href="#" class="text-accent hover:text-primary-light transition-colors">
+                            💼 LinkedIn
+                        </a>
+                        <a href="#" class="text-accent hover:text-primary-light transition-colors">
+                            🐙 GitHub
+                        </a>
+                        <a href="#" class="text-accent hover:text-primary-light transition-colors">
+                            🐦 Twitter
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-neutral-darkest relative z-10">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center gap-6 mb-4">
+                <a href="#" class="text-gray-400 hover:text-accent transition-colors">LinkedIn</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition-colors">GitHub</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition-colors">Twitter</a>
+                <a href="#" class="text-gray-400 hover:text-accent transition-colors">Email</a>
+            </div>
+            <p class="text-gray-500 text-sm">
+                © 2024 Portfolio. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
